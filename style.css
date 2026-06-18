@@ -1,0 +1,176 @@
+/* Reset básico para zerar margens do navegador */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background: linear-gradient(329.54deg, #29B6D1 0%, #00C7C7 100%);
+  color: #FFFFFF;
+}
+
+/* Container que ocupa a tela toda */
+#page-landing {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Caixa interna que limita o tamanho do conteúdo e organiza o layout */
+.content-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 1100px;
+  height: 100%;
+  max-height: 680px;
+  padding: 40px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+
+  /* Imagem de fundo (Ilustração das crianças) posicionada à direita */
+  background: url('images/ilustracao.svg') no-repeat 80% center;
+  background-size: contain;
+}
+
+/* Organização do topo (Logo de um lado, Cidade do outro) */
+header {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.location {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+  font-size: 24px;
+  line-height: 34px;
+}
+
+.location strong {
+  font-weight: 800;
+}
+
+/* Estilização dos textos principais */
+main {
+  max-width: 350px;
+}
+
+main h1 {
+  font-size: 76px;
+  font-weight: 900;
+  line-height: 74px;
+  letter-spacing: -0.02em;
+}
+
+main p {
+  margin-top: 40px;
+  font-size: 24px;
+  line-height: 34px;
+  font-weight: 600;
+}
+
+/* Botão Amarelo de Entrar */
+.enter-app {
+  position: absolute;
+  right: 40px;
+  bottom: 40px;
+
+  width: 80px;
+  height: 80px;
+  background: #FFD666;
+  border-radius: 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #8D734B;
+  transition: background-color 0.2s;
+}
+
+/* Efeito ao passar o mouse no botão */
+.enter-app:hover {
+  background: #96FEFF;
+  color: #15C3D6;
+}/* ================= TELA DO MAPA ================= */
+
+#page-map {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+  display: flex;
+}
+
+/* Estilo da Barra Lateral Fixa */
+#page-map aside {
+  width: 440px;
+  background: linear-gradient(329.54deg, #15B6D6 0%, #15D6D6 100%);
+  padding: 80px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+#page-map aside h2 {
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 42px;
+  margin-top: 64px;
+}
+
+#page-map aside p {
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 600;
+  margin-top: 24px;
+}
+
+#page-map aside footer {
+  display: flex;
+  flex-direction: column;
+  font-size: 20px;
+  line-height: 30px;
+}
+
+#page-map aside footer strong {
+  font-weight: 800;
+}
+
+/* Container do Mapa (ocupa todo o resto do espaço) */
+#map-container {
+  flex: 1;
+  background: #EBF2F5; /* Cor cinza clara do mapa do Figma enquanto não linkamos a API */
+  position: relative;
+}
+
+/* Botão Flutuante (+) */
+.create-orphanage {
+  position: absolute;
+  right: 40px;
+  bottom: 40px;
+  z-index: 10; /* Garante que o botão fica na frente do mapa */
+
+  width: 64px;
+  height: 64px;
+  background: #15C3D6;
+  border-radius: 20px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #FFFFFF;
+  transition: background-color 0.2s;
+}
+
+.create-orphanage:hover {
+  background: #17D6EB;
+}
